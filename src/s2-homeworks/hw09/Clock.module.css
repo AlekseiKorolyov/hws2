@@ -1,14 +1,28 @@
 .buttonsContainer {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
 }
 
 .clock {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #000000;
+    padding: 20px;
 }
 
 .watch {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #000000;
 }
 
 .watch strong {
+    font-weight: 700;
 }
 
 .more {
+    display: block;
+    font-size: 0.85rem;
+    color: #8a8a8a;
+    margin-top: 5px;
 }
