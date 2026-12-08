@@ -1,3 +1,41 @@
 .loader {
-    /*свг и/или анимация*/
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    background: conic-gradient(
+            from 110deg,
+            transparent 0deg,
+            #4f2ec9 300deg,
+            transparent 300deg
+    );
+
+    animation: loader-spin 1s linear infinite;
+}
+
+.loader::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border-radius: 50%;
+    background: #ffffff;
+}
+
+.loader::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #4f2ec9;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(50deg) translateY(-36px);
+}
+
+@keyframes loader-spin {
+    to {
+        transform: rotate(360deg);
+    }
 }
